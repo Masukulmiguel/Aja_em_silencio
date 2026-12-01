@@ -12,3 +12,8 @@ export type RootStackParams = {
   Capitulos: undefined;
   Leitor: { id: string };
 };
+
+export type AuthStackParams = {
+  Entrar: undefined;
+  CriarConta: undefined;
+};
