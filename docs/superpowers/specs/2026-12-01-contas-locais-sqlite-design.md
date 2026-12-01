@@ -21,10 +21,12 @@ A app passa a exigir uma conta local antes de ser usada. Sem servidor: tudo (con
 App.tsx
 └── SQLiteProvider (databaseName: aja-em-silencio.db, onInit: migrarEsquema)
     └── AuthProvider (sessão em expo-sqlite/kv-store)
-        ├── sem sessão → AuthStack (Entrar ↔ CriarConta)
-        └── com sessão → AppEstadoProvider (estado lido/gravado por conta em SQLite)
-                          └── Navegacao (existente)
+        └── AppEstadoProvider (sempre montado; sem sessão usa valores por omissão e não grava)
+            ├── sem sessão → AuthStack (Entrar ↔ CriarConta)
+            └── com sessão → Navegacao (existente)
 ```
+
+Nota: `AppEstadoProvider` fica montado também fora de sessão porque `useTema` (usado por `BotaoDourado` e todos os ecrãs) depende dele — sem sessão ele apenas expõe os valores por omissão e não persiste nada. Com sessão, o provider é remontado com `key={utilizadorId}` para nunca misturar o estado de duas contas.
 
 - **`SQLiteProvider`** (expo-sqlite) cria as tabelas na primeira abertura via `onInit` com `PRAGMA user_version` (padrão oficial do SDK 58).
 - **`AuthProvider`** expõe: `{ utilizador, aCarregar, entrar, registar, terminarSessao }`. A sessão guarda apenas o `utilizador_id` em `expo-sqlite/kv-store` (chave `aja-em-silencio:sessao:v1`); não há tokens — a verificação de password faz-se no login.
