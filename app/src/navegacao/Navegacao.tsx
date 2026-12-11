@@ -97,12 +97,12 @@ export function Navegacao() {
         <Stack.Screen
           name="Capitulos"
           component={Capitulos}
-          options={{ animation: 'slide_from_right' }}
+          options={{ animation: 'slide_from_right', animationDuration: 260 }}
         />
         <Stack.Screen
           name="Leitor"
           component={Leitor}
-          options={{ animation: 'slide_from_right' }}
+          options={{ animation: 'slide_from_right', animationDuration: 260 }}
         />
       </Stack.Navigator>
     </NavigationContainer>

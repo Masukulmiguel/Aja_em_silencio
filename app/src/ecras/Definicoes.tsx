@@ -14,6 +14,8 @@ import {
 } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
+import { useAuth } from '../auth/AuthProvider';
+import { EntradaSuave } from '../componentes/EntradaSuave';
 import { useAppEstado } from '../estado/AppEstado';
 import { useTema } from '../estado/useTema';
 import { useIrParaAba } from '../navegacao/hooks';
@@ -71,6 +73,7 @@ export function Definicoes() {
   const fontes = useFontes();
   const insets = useSafeAreaInsets();
   const irParaAba = useIrParaAba();
+  const { utilizador, terminarSessao } = useAuth();
   const {
     tema: modo,
     alternarTema,
@@ -90,19 +93,30 @@ export function Definicoes() {
 
   const abrirSobre = () =>
     Alert.alert(
-      'Aja em Silêncio',
-      'O guia para alcançar os teus objetivos 10 vezes mais rápido que a maioria.\n\nAutor: Adão Xavier H. António\nVersão 1.0.0',
+      'Sobre o Ebook',
+      'Aja em Silêncio\nO guia para alcançar os teus objetivos 10 vezes mais rápido que a maioria.\n\nAutor: Adão Xavier H. António\nEditor: Masukulu Miguel\nDesenvolvimento: codinglife-dev\nApoio: Visão Futuro\n\nVersão 1.0.0',
     );
 
   const partilhar = async () => {
     try {
       await Share.share({
         message:
-          'Aja em Silêncio — O guia para alcançar os teus objetivos 10 vezes mais rápido que a maioria, de Adão Xavier H. António.',
+          'Aja em Silêncio: O guia para alcançar os teus objetivos 10 vezes mais rápido que a maioria, de Adão Xavier H. António.',
       });
     } catch {
       // partilha cancelada
     }
+  };
+
+  const pedirTerminarSessao = () => {
+    Alert.alert(
+      'Terminar Sessão',
+      'Queres mesmo sair da tua conta neste dispositivo?',
+      [
+        { text: 'Cancelar', style: 'cancel' },
+        { text: 'Terminar', style: 'destructive', onPress: () => terminarSessao() },
+      ],
+    );
   };
 
   const contactar = async () => {
@@ -121,6 +135,7 @@ export function Definicoes() {
     tamanhoLetra === 'pequeno' ? 'Pequeno' : tamanhoLetra === 'grande' ? 'Grande' : 'Médio';
 
   return (
+    <EntradaSuave>
     <ScrollView
       style={[estilos.ecra, { backgroundColor: tema.fundo }]}
       contentContainerStyle={{
@@ -148,7 +163,7 @@ export function Definicoes() {
         </View>
         <View style={estilos.perfilTexto}>
           <Text style={[estilos.nome, { fontFamily: fontes.tituloMedio, color: tema.texto }]}>
-            Masukulu Miguel
+            {utilizador?.nome ?? 'Leitor'}
           </Text>
           <Text style={[estilos.desde, { color: tema.textoFraco }]}>
             Leitor desde {dataLeitor}
@@ -222,7 +237,7 @@ export function Definicoes() {
         />
         <Linha
           icone="information-circle-outline"
-          rotulo="Sobre o App"
+          rotulo="Sobre o Ebook"
           onPress={abrirSobre}
           tema={tema}
           fontes={fontes}
@@ -241,6 +256,13 @@ export function Definicoes() {
           tema={tema}
           fontes={fontes}
         />
+        <Linha
+          icone="log-out-outline"
+          rotulo="Terminar Sessão"
+          onPress={pedirTerminarSessao}
+          tema={tema}
+          fontes={fontes}
+        />
       </View>
 
       <LinearGradient
@@ -255,6 +277,7 @@ export function Definicoes() {
         </Text>
       </LinearGradient>
     </ScrollView>
+    </EntradaSuave>
   );
 }
 

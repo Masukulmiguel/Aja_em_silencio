@@ -11,6 +11,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { BotaoDourado } from '../componentes/BotaoDourado';
 import { CapaLivro } from '../componentes/CapaLivro';
+import { EntradaSuave } from '../componentes/EntradaSuave';
 import { LinhaSimples } from '../componentes/LinhaSimples';
 import { capitulos, extras, obterTexto } from '../data/capitulos';
 import { useAppEstado } from '../estado/AppEstado';
@@ -55,16 +56,17 @@ export function Biblioteca() {
     filtro !== '' && capitulosVisiveis.length === 0 && extrasVisiveis.length === 0;
 
   return (
-    <ScrollView
-      style={[estilos.ecra, { backgroundColor: tema.fundo }]}
-      contentContainerStyle={{
-        paddingTop: insets.top + 14,
-        paddingBottom: 32,
-        paddingHorizontal: 20,
-      }}
-      showsVerticalScrollIndicator={false}
-      keyboardShouldPersistTaps="handled"
-    >
+    <EntradaSuave>
+      <ScrollView
+        style={[estilos.ecra, { backgroundColor: tema.fundo }]}
+        contentContainerStyle={{
+          paddingTop: insets.top + 14,
+          paddingBottom: 32,
+          paddingHorizontal: 20,
+        }}
+        showsVerticalScrollIndicator={false}
+        keyboardShouldPersistTaps="handled"
+      >
       <Text style={[estilos.cabecalho, { fontFamily: fontes.titulo, color: tema.texto }]}>
         Biblioteca
       </Text>
@@ -97,9 +99,6 @@ export function Biblioteca() {
 
       <View style={estilos.capaArea}>
         <CapaLivro largura={214} altura={300} />
-        <Text style={[estilos.autorCapa, { color: tema.textoFraco }]}>
-          Adão Xavier H. António
-        </Text>
       </View>
 
       <BotaoDourado
@@ -136,7 +135,8 @@ export function Biblioteca() {
           ))}
         </>
       ) : null}
-    </ScrollView>
+      </ScrollView>
+    </EntradaSuave>
   );
 }
 
@@ -154,7 +154,6 @@ const estilos = StyleSheet.create({
   },
   pesquisaTexto: { flex: 1, fontSize: 15, fontFamily: sans, paddingVertical: 0 },
   capaArea: { alignItems: 'center', marginTop: 26, marginBottom: 22 },
-  autorCapa: { fontSize: 12.5, marginTop: 12, letterSpacing: 0.5 },
   botao: { marginBottom: 8 },
   semResultados: { fontSize: 14, textAlign: 'center', marginVertical: 24, fontFamily: sans },
   tituloSeccao: { fontSize: 20, marginTop: 22, marginBottom: 2 },

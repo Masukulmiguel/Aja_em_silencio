@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { Text } from 'react-native';
 import { act, render, waitFor } from '@testing-library/react-native';
 import { SQLiteProvider } from 'expo-sqlite';
@@ -22,15 +22,18 @@ jest.mock('@react-native-async-storage/async-storage', () =>
 
 const CHAVE_SESSAO = 'aja-em-silencio:sessao:v1';
 
-let authRef: AuthContext | null = null;
+const captura: { auth: AuthContext | null } = { auth: null };
 
 function Captura() {
-  authRef = useAuth();
+  const auth = useAuth();
+  useEffect(() => {
+    captura.auth = auth;
+  }, [auth]);
   return (
     <Text testID="saida">
       {JSON.stringify({
-        utilizador: authRef.utilizador,
-        aCarregar: authRef.aCarregar,
+        utilizador: auth.utilizador,
+        aCarregar: auth.aCarregar,
       })}
     </Text>
   );
@@ -61,7 +64,7 @@ const seedUtilizador = async (db: any) => {
 };
 
 beforeEach(async () => {
-  authRef = null;
+  captura.auth = null;
   await Storage.clearAsync();
 });
 
@@ -98,7 +101,7 @@ it('registar grava a sessão; terminarSessao limpa', async () => {
   });
 
   await act(async () => {
-    const r = await authRef!.registar({
+    const r = await captura.auth!.registar({
       nome: 'Ana Silva',
       email: 'ana@mail.com',
       password: 'segredo1',
@@ -115,7 +118,7 @@ it('registar grava a sessão; terminarSessao limpa', async () => {
   expect(await Storage.getItemAsync(CHAVE_SESSAO)).toBe('1');
 
   await act(async () => {
-    await authRef!.terminarSessao();
+    await captura.auth!.terminarSessao();
   });
 
   expect(saida(getByTestId).utilizador).toBeNull();

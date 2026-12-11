@@ -5,6 +5,7 @@ import { ImageBackground, ScrollView, StyleSheet, Text, View } from 'react-nativ
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { BotaoDourado } from '../componentes/BotaoDourado';
+import { EntradaSuave } from '../componentes/EntradaSuave';
 import { LinhaSimples } from '../componentes/LinhaSimples';
 import { capitulos, obterTexto } from '../data/capitulos';
 import { imagemDe } from '../data/imagens';
@@ -25,11 +26,12 @@ export function Inicio() {
   const textoActual = obterTexto(ultimoId) ?? capitulos[0];
 
   return (
-    <ScrollView
-      style={[estilos.ecra, { backgroundColor: tema.fundo }]}
-      contentContainerStyle={{ paddingBottom: 32 }}
-      showsVerticalScrollIndicator={false}
-    >
+    <EntradaSuave>
+      <ScrollView
+        style={[estilos.ecra, { backgroundColor: tema.fundo }]}
+        contentContainerStyle={{ paddingBottom: 32 }}
+        showsVerticalScrollIndicator={false}
+      >
       <ImageBackground
         source={imagemDe('capa')}
         style={[estilos.hero, { paddingTop: insets.top + 20 }]}
@@ -89,8 +91,9 @@ export function Inicio() {
             {percentagemGlobal}% do livro lido
           </Text>
         </View>
-      </View>
-    </ScrollView>
+        </View>
+      </ScrollView>
+    </EntradaSuave>
   );
 }
 

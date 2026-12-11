@@ -4,6 +4,7 @@ import { FlatList, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { CartaoCapitulo } from '../componentes/CartaoCapitulo';
+import { EntradaSuave } from '../componentes/EntradaSuave';
 import { textos } from '../data/capitulos';
 import { useAppEstado } from '../estado/AppEstado';
 import { useTema } from '../estado/useTema';
@@ -27,6 +28,7 @@ export function Marcadores() {
   );
 
   return (
+    <EntradaSuave>
     <View style={[estilos.ecra, { backgroundColor: tema.fundo }]}>
       <View style={[estilos.cabecalho, { paddingTop: insets.top + 14 }]}>
         <Text
@@ -70,6 +72,7 @@ export function Marcadores() {
         />
       )}
     </View>
+    </EntradaSuave>
   );
 }
 

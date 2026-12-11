@@ -1,0 +1,56 @@
+name: APK
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'app/**'
+      - '.github/workflows/apk.yml'
+  workflow_dispatch:
+
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Instalar SDK Android
+        run: |
+          yes | sdkmanager --licenses > /dev/null || true
+          sdkmanager "platform-tools" "platforms;android-36" "build-tools;36.0.0"
+
+      - name: Instalar dependencias
+        run: npm ci
+
+      - name: Gerar projeto nativo
+        run: npx expo prebuild -p android --no-install
+        env:
+          CI: true
+
+      - name: Compilar APK
+        run: |
+          chmod +x android/gradlew
+          cd android && ./gradlew assembleRelease --no-daemon
+        env:
+          CI: true
+
+      - name: Publicar APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: aja-em-silencio-apk
+          path: app/android/app/build/outputs/apk/release/*.apk
+          if-no-files-found: error

@@ -59,7 +59,7 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "paragrafo",
-        "texto": "Por isso, este livro foi escrito para ser usado, não para ser decorado. Cada capítulo termina com um exercício de sete dias. Se os fizeres todos, no fim terás trabalhado em silêncio durante mais de quatro meses — tempo suficiente para o resultado começar a falar."
+        "texto": "Por isso, este livro foi escrito para ser usado, não para ser decorado. Cada capítulo termina com um exercício de sete dias. Se os fizeres todos, no fim terás trabalhado em silêncio durante mais de quatro meses, tempo suficiente para o resultado começar a falar."
       },
       {
         "tipo": "destaque",
@@ -89,7 +89,7 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "paragrafo",
-        "texto": "É por isso que a regra número um é simples: cala a boca e trabalha. Não anuncies o que vais fazer — faz. Depois, se quiseres, mostra o resultado."
+        "texto": "É por isso que a regra número um é simples: cala a boca e trabalha. Não anuncies o que vais fazer, faz. Depois, se quiseres, mostra o resultado."
       },
       {
         "tipo": "titulo",
@@ -101,7 +101,7 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "paragrafo",
-        "texto": "Energia, porque explicar cansa mais do que executar. Concentração, porque a tua mente fica presa a preparar a resposta de cada um. E segurança, porque as reações dos outros — o entusiasmo que te ilude, o medo que te trava, a inveja que te ataca — já não são apenas palavras. São ventos que sopram para a tua fogueira."
+        "texto": "Energia, porque explicar cansa mais do que executar. Concentração, porque a tua mente fica presa a preparar a resposta de cada um. E segurança, porque as reações dos outros, o entusiasmo que te ilude, o medo que te trava, a inveja que te ataca, já não são apenas palavras. São ventos que sopram para a tua fogueira."
       },
       {
         "tipo": "paragrafo",
@@ -129,7 +129,7 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "paragrafo",
-        "texto": "Foi quando um amigo lhe perguntou: «Nuno, como está o projecto?» — e ele percebeu. O plano tinha morrido na boca, exactamente como os outros."
+        "texto": "Foi quando um amigo lhe perguntou: «Nuno, como está o projecto?», e ele percebeu. O plano tinha morrido na boca, exactamente como os outros."
       },
       {
         "tipo": "paragrafo",
@@ -154,21 +154,21 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "exercicio",
-        "titulo": "Exercício de 7 dias — O Silêncio Que Não Se Vê",
+        "titulo": "Exercício de 7 dias: O Silêncio Que Não Se Vê",
         "linhas": [
-          "DIA 1 — O diagnóstico",
+          "DIA 1: O diagnóstico",
           "Conta, só para ti, quantas vezes ontem disseste a alguém o que ias fazer. Não precisas de mudar nada ainda. Só precisas de ver o número.",
-          "DIA 2 — O primeiro passo mudo",
+          "DIA 2: O primeiro passo mudo",
           "Escreve o teu plano atual num papel, do começo ao fim. Guarda-o. Não lhe tires fotografia, não o partilhes.",
-          "DIA 3 — A primeira ação",
+          "DIA 3: A primeira ação",
           "Faz hoje a primeira ação do plano. Uma ação só, de trinta minutos. Não digas a ninguém que a fizeste.",
-          "DIA 4 — As onze",
+          "DIA 4: As onze",
           "Faz onze ações do teu plano em silêncio. Escolhe uma ação por hora e cumpre-a sem parar.",
-          "DIA 5 — O teste do amigo",
+          "DIA 5: O teste do amigo",
           "Alguém vai perguntar o que estás a fazer. Responde: «Estou a trabalhar. Depois mostro-te.»",
-          "DIA 6 — O silêncio desconfortável",
-          "Passa o dia inteiro sem partilhar nenhum plano. Repara no que sentes — e no que ganhaste em tempo.",
-          "DIA 7 — A revisão",
+          "DIA 6: O silêncio desconfortável",
+          "Passa o dia inteiro sem partilhar nenhum plano. Repara no que sentes, e no que ganhaste em tempo.",
+          "DIA 7: A revisão",
           "Abres o papel e risca tudo o que já fizeste. Escreve ao lado o que falta. Decide: continuas em silêncio durante mais trinta dias?"
         ]
       },
@@ -255,7 +255,7 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "paragrafo",
-        "texto": "O que mudou foi o método, não a pessoa. Passou a estudar às cinco e quarenta e cinco da manhã, antes de os meninos acordarem, com o telemóvel noutra divisão. Não disse a ninguém. Só disse a si própria: «Vinte e cinco minutos. Todos os dias.» Não estudou inglês — estudou contabilidade, trinta e cinco minutos, todos os dias, durante um ano."
+        "texto": "O que mudou foi o método, não a pessoa. Passou a estudar às cinco e quarenta e cinco da manhã, antes de os meninos acordarem, com o telemóvel noutra divisão. Não disse a ninguém. Só disse a si própria: «Vinte e cinco minutos. Todos os dias.» Não estudou inglês, estudou contabilidade, trinta e cinco minutos, todos os dias, durante um ano."
       },
       {
         "tipo": "paragrafo",
@@ -263,21 +263,21 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "exercicio",
-        "titulo": "Exercício de 7 dias — A Disciplina dos Trinta Minutos",
+        "titulo": "Exercício de 7 dias: A Disciplina dos Trinta Minutos",
         "linhas": [
-          "DIA 1 — A hora verdadeira",
+          "DIA 1: A hora verdadeira",
           "Escolhe a hora do dia em que és mais forte e escreve-a num papel. Vais usar essa hora durante os próximos trinta dias.",
-          "DIA 2 — O ritual",
+          "DIA 2: O ritual",
           "Cria um ritual de trinta minutos: o mesmo lugar, o mesmo som, o mesmo objeto. O ritual é o que faz o esforço automático.",
-          "DIA 3 — Sem testemunha",
+          "DIA 3: Sem testemunha",
           "Faz os teus trinta minutos sem que ninguém saiba. Não publiques, não comentes, não peças palpite.",
-          "DIA 4 — A negociação",
+          "DIA 4: A negociação",
           "Tenta negociar contigo próprio. Escreve o que o teu cérebro te oferece em troca de não fazeres. Depois escreve o que recebes por fazeres. Compara.",
-          "DIA 5 — A quebra",
+          "DIA 5: A quebra",
           "Faz uma coisa que te dé prazer e que não serve para nada: jogar, dançar, conversar. Descobre que a disciplina não apaga a vida, liberta-a.",
-          "DIA 6 — A sequência",
+          "DIA 6: A sequência",
           "Faz os teus trinta minutos duas vezes hoje. A segunda é a que prova que não foi sorte.",
-          "DIA 7 — A revisão",
+          "DIA 7: A revisão",
           "Escreve: quantos dias aguentaste? O que te fez falhar? Qual é o ajuste de amanhã?"
         ]
       },
@@ -328,7 +328,7 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "paragrafo",
-        "texto": "Informa, se for preciso. Informa quem te rodeia, para que ninguém seja pego de surpresa. Mas informa — não peças."
+        "texto": "Informa, se for preciso. Informa quem te rodeia, para que ninguém seja pego de surpresa. Mas informa, não peças."
       },
       {
         "tipo": "destaque",
@@ -352,7 +352,7 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "paragrafo",
-        "texto": "Quando a Judite finalmente abriu — sem avisar ninguém, com o dinheiro que juntou sozinha — a prima foi a primeira a aparecer na semana, para dizer: «Eu sempre disse que isso ia correr bem.»"
+        "texto": "Quando a Judite finalmente abriu, sem avisar ninguém, com o dinheiro que juntou sozinha, a prima foi a primeira a aparecer na semana, para dizer: «Eu sempre disse que isso ia correr bem.»"
       },
       {
         "tipo": "paragrafo",
@@ -367,28 +367,28 @@ export const textos: Texto[] = [
         "itens": [
           "Escreve a decisão numa frase: «Vou fazer X durante noventa dias.»",
           "Define a data de início antes de precisares de autorização.",
-          "Avisa duas ou três pessoas. Não peças opinião — avisa.",
+          "Avisa duas ou três pessoas. Não peças opinião, avisa.",
           "Executa a primeira ação no mesmo dia em que decidiste.",
           "Avalia aos noventa dias com factos, não com sentimento."
         ]
       },
       {
         "tipo": "exercicio",
-        "titulo": "Exercício de 7 dias — A Decisão Sem Permissão",
+        "titulo": "Exercício de 7 dias: A Decisão Sem Permissão",
         "linhas": [
-          "DIA 1 — O pedido que estás a adiar",
+          "DIA 1: O pedido que estás a adiar",
           "Escreve a decisão que andas a adiar. Aquela que sabes que devias tomar e não tomas. Sem justificação.",
-          "DIA 2 — A data",
+          "DIA 2: A data",
           "Escolhe a data de início. Põe no calendário. Não é uma intenção: é uma hora e um lugar.",
-          "DIA 3 — Avisa sem perguntar",
+          "DIA 3: Avisa sem perguntar",
           "Conta a uma pessoa o que vais fazer. Não termines a frase com «o que achas?». Termina com «começo na terça».",
-          "DIA 4 — O primeiro passo público",
+          "DIA 4: O primeiro passo público",
           "Faz a primeira ação do projecto. Não a anuncias antes: fazes.",
-          "DIA 5 — O medo em voz alta",
+          "DIA 5: O medo em voz alta",
           "Nomeia o medo que te prende. Escreve se esse medo é um facto ou uma história.",
-          "DIA 6 — Silêncio exterior",
+          "DIA 6: Silêncio exterior",
           "Pára de pedir opinião durante um dia inteiro. Repara quantas decisões tomaste sozinho, sem ninguém ao lado.",
-          "DIA 7 — A revisão",
+          "DIA 7: A revisão",
           "Passaste sete dias a decidir sem autorização. O que mudou? O que ainda precisa de mudar?"
         ]
       },
@@ -507,7 +507,7 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "paragrafo",
-        "texto": "Dois anos depois, a marca estava em três lojas. E o padrão que hoje é o mais vendido é exactamente o primeiro que desenhou — o que nunca mostrou a ninguém."
+        "texto": "Dois anos depois, a marca estava em três lojas. E o padrão que hoje é o mais vendido é exactamente o primeiro que desenhou, o que nunca mostrou a ninguém."
       },
       {
         "tipo": "titulo",
@@ -524,21 +524,21 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "exercicio",
-        "titulo": "Exercício de 7 dias — O Segredo Protegido",
+        "titulo": "Exercício de 7 dias: O Segredo Protegido",
         "linhas": [
-          "DIA 1 — O inventário",
+          "DIA 1: O inventário",
           "Lista as pessoas a quem contaste os teus planos nos últimos seis meses. Ao lado de cada nome, escreve o que elas disseram.",
-          "DIA 2 — O corte",
+          "DIA 2: O corte",
           "Escolhe as duas pessoas que mais te tiraram energia. Decide que, a partir de hoje, não lhes contas nada.",
-          "DIA 3 — O único confidente",
+          "DIA 3: O único confidente",
           "Escolhe uma pessoa que cumpra os três critérios e conta-lhe uma coisa. Só uma.",
-          "DIA 4 — A semente",
+          "DIA 4: A semente",
           "Faz hoje a ação mais pequena do teu projecto, sem contar a ninguém. Rega e não desenterres.",
-          "DIA 5 — A pergunta-padrão",
+          "DIA 5: A pergunta-padrão",
           "Quando alguém perguntar o que estás a fazer, usa a mesma frase: «Estou a trabalhar. Depois mostro-te.»",
-          "DIA 6 — A prova",
+          "DIA 6: A prova",
           "Tira uma fotografia, um esquema, um rascunho. Guarda-o. Não o publiques.",
-          "DIA 7 — A revisão",
+          "DIA 7: A revisão",
           "Passaste sete dias a proteger o que estás a construir. O que ganhaste em silêncio? E o que perdeste em barulho?"
         ]
       },
@@ -569,7 +569,7 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "paragrafo",
-        "texto": "Uma única peça em movimento provocou uma cascata que libertou mais de 94 mil joules — a energia que um homem de porte médio gasta ao executar 545 flexões de braço."
+        "texto": "Uma única peça em movimento provocou uma cascata que libertou mais de 94 mil joules, a energia que um homem de porte médio gasta ao executar 545 flexões de braço."
       },
       {
         "tipo": "paragrafo",
@@ -605,7 +605,7 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "paragrafo",
-        "texto": "Quando voltou ao inglês, já não se importava com as outras coisas — tinha provado que conseguia terminar uma coisa."
+        "texto": "Quando voltou ao inglês, já não se importava com as outras coisas, tinha provado que conseguia terminar uma coisa."
       },
       {
         "tipo": "destaque",
@@ -626,21 +626,21 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "exercicio",
-        "titulo": "Exercício de 7 dias — A Uma Coisa",
+        "titulo": "Exercício de 7 dias: A Uma Coisa",
         "linhas": [
-          "DIA 1 — A lista",
+          "DIA 1: A lista",
           "Escreve tudo o que tens em curso. Sem organizar, sem julgar. Só escrever.",
-          "DIA 2 — O corte",
+          "DIA 2: O corte",
           "Risca tudo o que não é a tua UMA coisa. Escolhe-a com rigor e escreve-a no topo.",
-          "DIA 3 — A primeira hora",
+          "DIA 3: A primeira hora",
           "As tuas primeiras horas de hoje pertencem só a essa coisa. Sem telemóvel, sem música com letra, sem conversas.",
-          "DIA 4 — A regra do telemóvel",
+          "DIA 4: A regra do telemóvel",
           "Aplica a regra: só pegas no telemóvel depois de teres feito a primeira tarefa do dia. Regista as vezes que a quebraste.",
-          "DIA 5 — O não mudo",
+          "DIA 5: O não mudo",
           "Recusa um convite que te tire do foco. Não dês justificações longas. «Hoje não posso» chega.",
-          "DIA 6 — O bloco de duas horas",
+          "DIA 6: O bloco de duas horas",
           "Faz a tua UMA coisa durante duas horas seguidas, sem parar. Repara na diferença.",
-          "DIA 7 — A revisão",
+          "DIA 7: A revisão",
           "Qual foi a tua UMA coisa? O que fizeste nela? O que é a UMA coisa de amanhã?"
         ]
       },
@@ -693,7 +693,7 @@ export const textos: Texto[] = [
         "tipo": "lista",
         "itens": [
           "**Medo de falhar.** «Se eu tentar e não conseguir, vou passar vergonha.» Mas se não tentares, já falhaste.",
-          "**Medo do julgamento.** «E se rirem de mim?» Vão rir no início — sempre riem. Depois, quando der certo, vão dizer que sempre acreditaram em ti.",
+          "**Medo do julgamento.** «E se rirem de mim?» Vão rir no início, sempre riem. Depois, quando der certo, vão dizer que sempre acreditaram em ti.",
           "**Medo de não ser suficiente.** «Eu não sou bom o suficiente.» Ninguém começa pronto. Ficas suficiente no caminho, enquanto fazes."
         ]
       },
@@ -743,27 +743,27 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "exercicio",
-        "titulo": "Exercício de 7 dias — A Coragem Pequena",
+        "titulo": "Exercício de 7 dias: A Coragem Pequena",
         "linhas": [
-          "DIA 1 — O mapa do medo",
-          "Escreve as três coisas que mais receias fazer. Não as justificações — as ações.",
-          "DIA 2 — A menor versão",
+          "DIA 1: O mapa do medo",
+          "Escreve as três coisas que mais receias fazer. Não as justificações, as ações.",
+          "DIA 2: A menor versão",
           "Escolhe uma delas e escreve a versão mais pequena possível. Dez minutos. Uma pessoa. Um produto.",
-          "DIA 3 — O passo mínimo",
+          "DIA 3: O passo mínimo",
           "Faz a versão mínima. Hoje. Sem esperar que o medo desapareça.",
-          "DIA 4 — O medo em silêncio",
+          "DIA 4: O medo em silêncio",
           "Não digas a ninguém o que te custa fazer. Observa o que muda quando o medo fica só contigo.",
-          "DIA 5 — A repetição",
+          "DIA 5: A repetição",
           "Repete a mesma ação. A segunda repetição é o que transforma coragem em hábito.",
-          "DIA 6 — O cenário do pior",
+          "DIA 6: O cenário do pior",
           "Imagina o pior cenário e escreve o que farias no dia seguinte. Se sobrevives a esse, o medo perde força.",
-          "DIA 7 — A revisão",
+          "DIA 7: A revisão",
           "Qual foi a coisa que fizeste com medo? O que sentiste depois? O que fica mais fácil a partir de agora?"
         ]
       },
       {
         "tipo": "destaque",
-        "texto": "Escolhe uma ação pequena que tens medo de fazer, e faz em silêncio, sem esperar coragem — porque a coragem não é sentir-se forte. É agir mesmo a tremer."
+        "texto": "Escolhe uma ação pequena que tens medo de fazer, e faz em silêncio, sem esperar coragem, porque a coragem não é sentir-se forte. É agir mesmo a tremer."
       }
     ],
     "numero": 6,
@@ -816,7 +816,7 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "paragrafo",
-        "texto": "**De manhã — prepara a mente**"
+        "texto": "**De manhã: prepara a mente**"
       },
       {
         "tipo": "lista",
@@ -828,7 +828,7 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "paragrafo",
-        "texto": "**De dia — faz o trabalho**"
+        "texto": "**De dia: faz o trabalho**"
       },
       {
         "tipo": "lista",
@@ -839,7 +839,7 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "paragrafo",
-        "texto": "**De noite — fecha o dia**"
+        "texto": "**De noite: fecha o dia**"
       },
       {
         "tipo": "lista",
@@ -898,21 +898,21 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "exercicio",
-        "titulo": "Exercício de 7 dias — A Rotina de Trinta Minutos",
+        "titulo": "Exercício de 7 dias: A Rotina de Trinta Minutos",
         "linhas": [
-          "DIA 1 — O acordo",
+          "DIA 1: O acordo",
           "Escreve a tua rotina em três blocos: manhã, dia e noite. Máximo três pontos por bloco.",
-          "DIA 2 — O telemóvel",
+          "DIA 2: O telemóvel",
           "Acorda e não toques no telemóvel durante trinta minutos. Põe o despertador fora do quarto.",
-          "DIA 3 — A leitura",
+          "DIA 3: A leitura",
           "Lê dez páginas de um livro. Escolhe um que te obrigue a pensar, não a dormir.",
-          "DIA 4 — A UMA coisa",
+          "DIA 4: A UMA coisa",
           "Faz a tua tarefa mais importante antes de tudo o resto. Mede quanto tempo levaste.",
-          "DIA 5 — As três coisas",
+          "DIA 5: As três coisas",
           "À noite, escreve três coisas que fizeste bem hoje. Vais notar que houve mais do que pensavas.",
-          "DIA 6 — O dia de amanhã",
+          "DIA 6: O dia de amanhã",
           "Prepara amanhã antes de dormir. Escreve a UMA coisa. Deixa o papel à vista.",
-          "DIA 7 — A revisão",
+          "DIA 7: A revisão",
           "Consegueste aguentar sete dias? Em que dia falhares? Qual é o ajuste mínimo para não falhar dois dias seguidos?"
         ]
       },
@@ -943,7 +943,7 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "paragrafo",
-        "texto": "Se alguém te insulta e tu respondes, ficas igual a ele. Se ficas em silêncio, ficas acima. Quando não respondes, a pessoa fica sem poder sobre ti — porque era a tua reação que ela queria."
+        "texto": "Se alguém te insulta e tu respondes, ficas igual a ele. Se ficas em silêncio, ficas acima. Quando não respondes, a pessoa fica sem poder sobre ti, porque era a tua reação que ela queria."
       },
       {
         "tipo": "titulo",
@@ -995,7 +995,7 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "paragrafo",
-        "texto": "O Ilunga respondeu — sempre. Explicou-se, justificou-se, e ao fim de cada conversa saía da sala a sentir-se pior do que quando entrou."
+        "texto": "O Ilunga respondeu, sempre. Explicou-se, justificou-se, e ao fim de cada conversa saía da sala a sentir-se pior do que quando entrou."
       },
       {
         "tipo": "paragrafo",
@@ -1007,7 +1007,7 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "paragrafo",
-        "texto": "Nas semanas seguintes, os comentários diminuíram. O Ilunga foi promovido dois meses depois. O que mudou não foi a sua competência — foi a sua resposta."
+        "texto": "Nas semanas seguintes, os comentários diminuíram. O Ilunga foi promovido dois meses depois. O que mudou não foi a sua competência, foi a sua resposta."
       },
       {
         "tipo": "destaque",
@@ -1015,21 +1015,21 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "exercicio",
-        "titulo": "Exercício de 7 dias — O Filtro das Três Perguntas",
+        "titulo": "Exercício de 7 dias: O Filtro das Três Perguntas",
         "linhas": [
-          "DIA 1 — A recolha",
+          "DIA 1: A recolha",
           "Durante um dia, anota todas as críticas que recebes. Não respondas a nenhuma. Apenas anota.",
-          "DIA 2 — A primeira pergunta",
+          "DIA 2: A primeira pergunta",
           "Para cada crítica anotada, responde por escrito: quem é esta pessoa? Já fez o que eu quero fazer?",
-          "DIA 3 — A segunda pergunta",
+          "DIA 3: A segunda pergunta",
           "Para cada crítica, responde: é verdade? Escreve o que mudarias se fosse.",
-          "DIA 4 — A terceira pergunta",
+          "DIA 4: A terceira pergunta",
           "Para cada crítica, responde: vale a minha energia? Atribui um número de um a cinco.",
-          "DIA 5 — A proteção",
+          "DIA 5: A proteção",
           "Corta a notificação de quem te dá mais ruído. Escreve a tua regra.",
-          "DIA 6 — Aphrase",
+          "DIA 6: Aphrase",
           "Faz um exercício de comunicação assertiva: «Quero falar sobre isto, mas não agora.» Sem agressividade, sem hesitação.",
-          "DIA 7 — A revisão",
+          "DIA 7: A revisão",
           "Qual das três perguntas te poupou mais tempo esta semana? Usa-a todos os dias durante o próximo mês."
         ]
       },
@@ -1084,7 +1084,7 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "paragrafo",
-        "texto": "O Evaristo trabalhava numa oficina de eletromecânica. Tinha acabado uma reparação difícil — injectores, um trabalho de seis horas — e tinha um vídeo no telemóvel que mostrava tudo, do início ao fim."
+        "texto": "O Evaristo trabalhava numa oficina de eletromecânica. Tinha acabado uma reparação difícil, injectores, um trabalho de seis horas, e tinha um vídeo no telemóvel que mostrava tudo, do início ao fim."
       },
       {
         "tipo": "paragrafo",
@@ -1136,21 +1136,21 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "exercicio",
-        "titulo": "Exercício de 7 dias — O Resultado Antes da Palavra",
+        "titulo": "Exercício de 7 dias: O Resultado Antes da Palavra",
         "linhas": [
-          "DIA 1 — O inventário",
+          "DIA 1: O inventário",
           "Lista as três coisas que fizeste esta semana e falaste. Porque é que as falaste?",
-          "DIA 2 — O filtro",
+          "DIA 2: O filtro",
           "Escreve um filtro: «Só falo do meu trabalho quando alguém me pergunta ou quando o resultado já está pronto.»",
-          "DIA 3 — A prova",
+          "DIA 3: A prova",
           "Termina uma coisa e não digas nada a ninguém. Espera um dia.",
-          "DIA 4 — A resposta espontânea",
+          "DIA 4: A resposta espontânea",
           "Alguém vai perguntar. Responde com factos: o que fizeste, o que mudou. Sem promessas.",
-          "DIA 5 — O sem vídeo",
+          "DIA 5: O sem vídeo",
           "Não publiques nada sobre o teu trabalho. Mede o que sentes durante as seis horas seguintes.",
-          "DIA 6 — O silêncio útil",
+          "DIA 6: O silêncio útil",
           "Quando vier a vontade de anunciar, escreve a frase num papel e guarda-a. Vê o que resta quando a guardas.",
-          "DIA 7 — A revisão",
+          "DIA 7: A revisão",
           "O que foi mais fácil: trabalhar ou explicar? O que decide se o teu trabalho serve para alguma coisa?"
         ]
       },
@@ -1213,7 +1213,7 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "paragrafo",
-        "texto": "A Yara trabalhava no balcão de uma farmácia e tinha um plano: abrir uma loja de produtos naturais. Sabia quase tudo — conhecia o mercado, conhecia a concorrência, tinha contactos."
+        "texto": "A Yara trabalhava no balcão de uma farmácia e tinha um plano: abrir uma loja de produtos naturais. Sabia quase tudo, conhecia o mercado, conhecia a concorrência, tinha contactos."
       },
       {
         "tipo": "paragrafo",
@@ -1258,21 +1258,21 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "exercicio",
-        "titulo": "Exercício de 7 dias — O Desafio de 7 Dias",
+        "titulo": "Exercício de 7 dias: O Desafio de 7 Dias",
         "linhas": [
-          "DIA 1 — Silencia",
+          "DIA 1: Silencia",
           "Não contas nenhum plano a ninguém. Silencia três páginas ou três conversas que te distraem.",
-          "DIA 2 — Escolhe",
+          "DIA 2: Escolhe",
           "Escolhe UMA coisa para focar nos próximos noventa dias. Não a contas a ninguém.",
-          "DIA 3 — Começa pequeno",
+          "DIA 3: Começa pequeno",
           "Faz a primeira ação pequena: trinta minutos, em silêncio, sem publicar.",
-          "DIA 4 — Age com medo",
+          "DIA 4: Age com medo",
           "Faz uma coisa que tens medo de fazer, mas que precisas. Faz mesmo a tremer.",
-          "DIA 5 — Não respondas",
+          "DIA 5: Não respondas",
           "Quando alguém te provocar ou criticar, não respondas. Guarda a tua energia.",
-          "DIA 6 — Rotina",
+          "DIA 6: Rotina",
           "Trinta minutos sem telemóvel de manhã. Faz a tua UMA coisa. À noite, escreve três coisas que fizeste bem.",
-          "DIA 7 — Olha para trás",
+          "DIA 7: Olha para trás",
           "Vê o que fizeste em silêncio. Ninguém viu, mas tu fizeste. Agora decide: vais continuar?"
         ]
       },
@@ -1371,21 +1371,21 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "exercicio",
-        "titulo": "Exercício de 7 dias — O Desafio Corta o Ruído",
+        "titulo": "Exercício de 7 dias: O Desafio Corta o Ruído",
         "linhas": [
-          "DIA 1 — O diagnóstico",
+          "DIA 1: O diagnóstico",
           "Hoje não mudes nada, só observa. À noite, escreve: quantas horas fiquei no telemóvel? O que mais me distraiu? Escreve a verdade, sem mentir a ti mesmo.",
-          "DIA 2 — A manhã limpa",
+          "DIA 2: A manhã limpa",
           "Das oito ao meio-dia, telemóvel no modo avião. Sem vídeos, sem estados, sem notícias. Só tu e o teu trabalho. No fim, escreve como te sentiste.",
-          "DIA 3 — A limpeza",
+          "DIA 3: A limpeza",
           "Apaga ou silencia três coisas que te roubam tempo: uma aplicação, um grupo, uma pessoa que só te traz negatividade nas redes. Não é maldade, é protecção.",
-          "DIA 4 — O silêncio da noite",
+          "DIA 4: O silêncio da noite",
           "Uma hora antes de dormir, sem telemóvel e sem ecrã. Só caderno e pensamento. Escreve três coisas que queres alcançar este ano.",
-          "DIA 5 — A dieta de informação",
+          "DIA 5: A dieta de informação",
           "Não vejas notícias más, não entres em discussões na internet, não vejas fofocas. Se alguém vier com fofoca, responde: «Não me cuentas, estou focado.»",
-          "DIA 6 — O dia do foco total",
+          "DIA 6: O dia do foco total",
           "Escolhe uma coisa importante e faz durante duas horas sem parar, sem telemóvel, sem música com letra, sem interrupção.",
-          "DIA 7 — A nova regra",
+          "DIA 7: A nova regra",
           "Cria a tua regra para sempre: «Só pego no telemóvel depois de fazer a primeira tarefa do dia.» Escreve a regra num papel e cola na parede. No fim, responde no caderno: o que mudou na minha cabeça quando cortei o ruído?"
         ]
       },
@@ -1444,7 +1444,7 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "paragrafo",
-        "texto": "Há uma fase da tua vida em que terás de caminhar sozinho — não porque ninguém te ama, mas porque ninguém compreende a visão que Deus colocou em ti. Tentar explicar essa visão a quem não a recebeu é um esforço vão: vão rir, vão duvidar, vão dizer que estás a exagerar."
+        "texto": "Há uma fase da tua vida em que terás de caminhar sozinho, não porque ninguém te ama, mas porque ninguém compreende a visão que Deus colocou em ti. Tentar explicar essa visão a quem não a recebeu é um esforço vão: vão rir, vão duvidar, vão dizer que estás a exagerar."
       },
       {
         "tipo": "titulo",
@@ -1453,7 +1453,7 @@ export const textos: Texto[] = [
       {
         "tipo": "lista",
         "itens": [
-          "**Aprendes a ouvir a tua própria voz.** Quando estás sempre rodeado, ouves a voz dos outros: o que deves fazer, o que deves vestir, como deves viver. Na solidão, essas vozes calam-se. E finalmente ouves a tua — descobres o que realmente queres, e não o que te impuseram.",
+          "**Aprendes a ouvir a tua própria voz.** Quando estás sempre rodeado, ouves a voz dos outros: o que deves fazer, o que deves vestir, como deves viver. Na solidão, essas vozes calam-se. E finalmente ouves a tua, descobres o que realmente queres, e não o que te impuseram.",
           "**Desenvolves resiliência emocional.** Quem não suporta estar só torna-se dependente: depende de mensagens, de convites, de validação. Quem aprende que a sua paz não depende da presença de ninguém.",
           "**Ganhas profundidade.** As pessoas superficiais vivem de aparências; as pessoas profundas vivem de reflexão. A profundidade não nasce na festa, nasce na introspecção, nasce quando tens coragem de ficar a sós com os teus pensamentos, com os teus medos, com as tuas feridas, e enfrentá-los sem fuga."
         ]
@@ -1496,21 +1496,21 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "exercicio",
-        "titulo": "Exercício de 7 dias — O Retiro Interior",
+        "titulo": "Exercício de 7 dias: O Retiro Interior",
         "linhas": [
-          "DIA 1 — O reconhecimento",
+          "DIA 1: O reconhecimento",
           "Escreve com sinceridade: tenho medo de ficar sozinho porquê? Identifica a origem do teu medo. É medo de ser esquecido? É medo de enfrentar os teus pensamentos? Escreve sem censura.",
-          "DIA 2 — A hora sagrada",
+          "DIA 2: A hora sagrada",
           "Reserva uma hora sozinho, sem telemóvel, sem música, sem companhia. Apenas tu e um caderno. Pergunta a ti mesmo: o que quero realmente para a minha vida, sem a opinião dos outros?",
-          "DIA 3 — O jejum social",
+          "DIA 3: O jejum social",
           "Recusa um convite que não contribui para o teu crescimento. Não por arrogância, mas por disciplina. Usa esse tempo para trabalhar num objetivo teu. Observa a culpa que surge e ultrapassa-a.",
-          "DIA 4 — O encontro contigo",
+          "DIA 4: O encontro contigo",
           "Faz uma caminhada sozinho, sem auscultadores. Observa a cidade, observa os teus pensamentos, deixa a mente divagar e depois escreve três ideias que surgirem nesse silêncio.",
-          "DIA 5 — A purificação de influências",
+          "DIA 5: A purificação de influências",
           "Identifica uma relação que te drena energia, que só te procura para fofocas ou lamentações. Estabelece um limite saudável: não respondas de imediato, não te envolvas.",
-          "DIA 6 — A conversa profunda",
+          "DIA 6: A conversa profunda",
           "Escreve uma carta para ti mesmo daqui a cinco anos. Descreve onde queres estar, quem queres ser, o que queres ter conquistado. Lê em voz alta. Essa carta é o teu mapa.",
-          "DIA 7 — A celebração da solidão",
+          "DIA 7: A celebração da solidão",
           "Faz algo sozinho que te dê prazer: um jantar, um café, uma leitura, sem precisar de companhia para te sentires completo. No fim, responde: o que a solidão me ensinou que a multidão nunca me ensinaria?"
         ]
       },
@@ -1581,7 +1581,7 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "paragrafo",
-        "texto": "No final do mês, o seu saldo era nulo — e aqueles que ele auxiliara nem se recordavam do favor."
+        "texto": "No final do mês, o seu saldo era nulo, e aqueles que ele auxiliara nem se recordavam do favor."
       },
       {
         "tipo": "paragrafo",
@@ -1613,21 +1613,21 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "exercicio",
-        "titulo": "Exercício de 7 dias — A Disciplina do Não",
+        "titulo": "Exercício de 7 dias: A Disciplina do Não",
         "linhas": [
-          "DIA 1 — O inventário",
+          "DIA 1: O inventário",
           "Escreve todas as situações em que disseste sim na última semana e te arrependeste. Observa o padrão: a quem dizes sim por medo? A quem dizes sim por culpa?",
-          "DIA 2 — A frase",
+          "DIA 2: A frase",
           "Escreve a tua frase de recusa. Curta, firme e sem pedir desculpa: «Não posso, tenho outro compromisso.»",
-          "DIA 3 — O primeiro não",
-          "Recusa uma coisa pequena hoje. Repara no que sentes — e no que não acontece de catastrophicamente.",
-          "DIA 4 — O limite",
+          "DIA 3: O primeiro não",
+          "Recusa uma coisa pequena hoje. Repara no que sentes, e no que não acontece de catastrophicamente.",
+          "DIA 4: O limite",
           "Identifica uma relação ou obrigação que te drena. Escreve o limite que vais passar a ter.",
-          "DIA 5 — O sem explicação",
+          "DIA 5: O sem explicação",
           "Recusa um pedido sem dar justificação longa. Uma frase. Fim.",
-          "DIA 6 — O não ao consumo",
+          "DIA 6: O não ao consumo",
           "Diz não a uma compra que não precisavas hoje. Observa o que acontece no orçamento e na cabeça.",
-          "DIA 7 — A revisão",
+          "DIA 7: A revisão",
           "Quantas vezes disseste não? Quanto tempo recuperaste? Escreve a tua regra permanente de limites."
         ]
       },
@@ -1694,7 +1694,7 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "paragrafo",
-        "texto": "O mais caro de tudo é a soma: semanas de irritação por causa de dez minutos de conversa. E, no fim, o assunto fica exactamente como estava — mas com menos energia para o resolver."
+        "texto": "O mais caro de tudo é a soma: semanas de irritação por causa de dez minutos de conversa. E, no fim, o assunto fica exactamente como estava, mas com menos energia para o resolver."
       },
       {
         "tipo": "destaque",
@@ -1722,7 +1722,7 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "paragrafo",
-        "texto": "O cliente aceitou. Porque a segunda vez, o Abel não discutiu — mostrou o documento e ofereceu uma solução alternativa."
+        "texto": "O cliente aceitou. Porque a segunda vez, o Abel não discutiu, mostrou o documento e ofereceu uma solução alternativa."
       },
       {
         "tipo": "destaque",
@@ -1756,21 +1756,21 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "exercicio",
-        "titulo": "Exercício de 7 dias — A Escolha da Paz",
+        "titulo": "Exercício de 7 dias: A Escolha da Paz",
         "linhas": [
-          "DIA 1 — A lista",
+          "DIA 1: A lista",
           "Escreve as três discussões que te ocupam mais energia nos últimos trinta dias. Quem estava em cada uma?",
-          "DIA 2 — O objectivo",
+          "DIA 2: O objectivo",
           "Para cada uma, escreve: o que eu queria resolver? Escreve a resposta honesta.",
-          "DIA 3 — A resposta única",
+          "DIA 3: A resposta única",
           "Quando surgir uma crítica hoje, responde uma vez. Sem repetição. Sem justificar a segunda vez.",
-          "DIA 4 — A alternativa",
+          "DIA 4: A alternativa",
           "Oferece uma solução concreta a alguém que discuta contigo. Uma escolha, não um discurso.",
-          "DIA 5 — A saída",
+          "DIA 5: A saída",
           "Diz: «Quero continuar isto noutro dia.» E sai. Mede quanto tempo recuperaste.",
-          "DIA 6 — A paz",
+          "DIA 6: A paz",
           "Passa o dia sem defender nada. Repara em quantas discussões não precisavas de ter.",
-          "DIA 7 — A revisão",
+          "DIA 7: A revisão",
           "Qual das discussões foi realmente importante? O que ganhaste em silêncio esta semana?"
         ]
       },
@@ -1874,7 +1874,7 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "paragrafo",
-        "texto": "É legítimo revelar quando precisas de partnership, de recurso ou de permissão legal. É legítimo revelar quando o silêncio já está a custar-te mais do que a exposição. E é legítimo revelar quando o teu projecto envolve outras pessoas — elas têm direito a saber."
+        "texto": "É legítimo revelar quando precisas de partnership, de recurso ou de permissão legal. É legítimo revelar quando o silêncio já está a custar-te mais do que a exposição. E é legítimo revelar quando o teu projecto envolve outras pessoas, elas têm direito a saber."
       },
       {
         "tipo": "paragrafo",
@@ -1882,21 +1882,21 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "exercicio",
-        "titulo": "Exercício de 7 dias — 90 Dias em Silêncio",
+        "titulo": "Exercício de 7 dias: 90 Dias em Silêncio",
         "linhas": [
-          "DIA 1 — O círculo",
+          "DIA 1: O círculo",
           "Decide quem entra no teu círculo de confiança. Escreve os nomes e o motivo de cada um.",
-          "DIA 2 — O documento",
+          "DIA 2: O documento",
           "Escreve o teu plano numa página: o objectivo, o prazo, o número. Só para ti.",
-          "DIA 3 — O marco",
+          "DIA 3: O marco",
           "Faz hoje um marco concreto e regista-o. Data, acção, resultado.",
-          "DIA 4 — O silêncio",
+          "DIA 4: O silêncio",
           "Não contas o teu plano a ninguém hoje. Trabalha nele durante uma hora inteira.",
-          "DIA 5 — A tentação",
+          "DIA 5: A tentação",
           "Quando a vontade de contar aparecer, escreve a mensagem e não a envies. Mede quanto tempo demora a passar.",
-          "DIA 6 — O teste",
+          "DIA 6: O teste",
           "Diz a uma pessoa de confiança: «Estou a trabalhar em algo. Quando tiver resultado, mostro-te.» Repara na reacção.",
-          "DIA 7 — A revisão",
+          "DIA 7: A revisão",
           "Passaste sete dias a construir em segredo. O que ganhaste em concentração? O que perdeste em apoio? O que ajustas?"
         ]
       },
@@ -1964,9 +1964,9 @@ export const textos: Texto[] = [
       {
         "tipo": "lista",
         "itens": [
-          "**A quem pode emprestar** — e cobrar juros mais altos, porque sabe que precisas.",
-          "**A quem pode pedir** — e à espera do teu sim.",
-          "**A ti próprio** — e a tua mente começa a sentir o valor do dinheiro antes de o teres."
+          "**A quem pode emprestar** e cobrar juros mais altos, porque sabe que precisas.",
+          "**A quem pode pedir** e à espera do teu sim.",
+          "**A ti próprio** e a tua mente começa a sentir o valor do dinheiro antes de o teres."
         ]
       },
       {
@@ -1987,7 +1987,7 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "paragrafo",
-        "texto": "Ele não tinha carro. Não tinha casa. E odiava esse conversa, porque cada vez mais se sentia um perdedor — não pelo que fazia, mas pelo que não tinha."
+        "texto": "Ele não tinha carro. Não tinha casa. E odiava esse conversa, porque cada vez mais se sentia um perdedor, não pelo que fazia, mas pelo que não tinha."
       },
       {
         "tipo": "paragrafo",
@@ -2021,21 +2021,21 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "exercicio",
-        "titulo": "Exercício de 7 dias — O Cofre Silencioso",
+        "titulo": "Exercício de 7 dias: O Cofre Silencioso",
         "linhas": [
-          "DIA 1 — O número",
+          "DIA 1: O número",
           "Descobre exactamente quanto ganhas e quanto gastas por mês. Escreve os dois números. Só os números.",
-          "DIA 2 — A regra",
+          "DIA 2: A regra",
           "Escolhe uma percentagem para guardar. Começa com cinco por cento, se for preciso. O valor não importa; a regularidade importa.",
-          "DIA 3 — O silêncio",
+          "DIA 3: O silêncio",
           "Não falas de dinheiro hoje. Nem do teu, nem do dos outros. Observa a vontade de comentar.",
-          "DIA 4 — O fundo",
+          "DIA 4: O fundo",
           "Separa o dinheiro guardado num sítio diferente do dinheiro do dia a dia. O que está separado já não está disponível.",
-          "DIA 5 — A comparação",
+          "DIA 5: A comparação",
           "Escreve as três comparações que fizeste este mês com a vida dos outros. Escreve o que cada uma te custou.",
-          "DIA 6 — A pergunta",
-          "Pergunta a ti mesmo: o que compro — tempo ou aparência? E o que compraria se só pudesses comprar uma coisa?",
-          "DIA 7 — A revisão",
+          "DIA 6: A pergunta",
+          "Pergunta a ti mesmo: o que compro, tempo ou aparência? E o que compraria se só pudesses comprar uma coisa?",
+          "DIA 7: A revisão",
           "Quanto guardaste? Quanto tempo falta para teres três meses de reserva? Qual é o passo de amanhã?"
         ]
       },
@@ -2070,7 +2070,7 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "paragrafo",
-        "texto": "E quando alguém lhe pergunta «quando é que vais colher?», não responde. Sabe que a resposta honesta — «não sei, depende» — parece falta de compromisso, quando é exactamente o contrário."
+        "texto": "E quando alguém lhe pergunta «quando é que vais colher?», não responde. Sabe que a resposta honesta, «não sei, depende», parece falta de compromisso, quando é exactamente o contrário."
       },
       {
         "tipo": "titulo",
@@ -2155,21 +2155,21 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "exercicio",
-        "titulo": "Exercício de 7 dias — A Semente e a Colheita",
+        "titulo": "Exercício de 7 dias: A Semente e a Colheita",
         "linhas": [
-          "DIA 1 — O projecto",
+          "DIA 1: O projecto",
           "Escreve qual é o projecto que estás a cultivar. Escreve também a data estimada da primeira colheita.",
-          "DIA 2 — O dia",
+          "DIA 2: O dia",
           "Pergunta a ti mesmo: o que vou fazer hoje, neste projecto? Trabalha só nessa resposta.",
-          "DIA 3 — O sinal visível",
+          "DIA 3: O sinal visível",
           "Identifica um sinal visível de crescimento que existe hoje. Regista-o.",
-          "DIA 4 — A impaciência",
+          "DIA 4: A impaciência",
           "Repara em quantas vezes hoje quiseste ver resultados. Escreve o que farias em vez de esperar.",
-          "DIA 5 — A semente",
+          "DIA 5: A semente",
           "Faz hoje o trabalho invisível: a preparação, o estudo, a limpeza, a melhoria. Aquilo que só se vê mais tarde.",
-          "DIA 6 — A comparação",
+          "DIA 6: A comparação",
           "Pára de comparar a tua fase com a fase final de outra pessoa. Escreve por que motivo essa comparação não te serve.",
-          "DIA 7 — A revisão",
+          "DIA 7: A revisão",
           "O que está a crescer, mesmo sem dar frutos? O que precisas de continuar a fazer durante mais noventa dias?"
         ]
       },
@@ -2298,21 +2298,21 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "exercicio",
-        "titulo": "Exercício de 7 dias — O Discurso de Sessenta Segundos",
+        "titulo": "Exercício de 7 dias: O Discurso de Sessenta Segundos",
         "linhas": [
-          "DIA 1 — O inventário",
+          "DIA 1: O inventário",
           "Pensa em três situações em que falaste demais nos últimos seis meses. Em duas delas, falaste a mais?",
-          "DIA 2 — A frase principal",
+          "DIA 2: A frase principal",
           "Escreve a primeira frase que dizias em cada uma. A frase mais importante do discurso é a primeira.",
-          "DIA 3 — O ponto",
+          "DIA 3: O ponto",
           "Pratica dizer uma ideia em vinte segundos, sem rodeios. Grava-te a ti próprio e ouve.",
-          "DIA 4 — O pedido",
+          "DIA 4: O pedido",
           "Fala com alguém hoje, mas sem te justificar. Pede uma coisa concreta, sem contexto nem desculpa.",
-          "DIA 5 — O silêncio depois",
+          "DIA 5: O silêncio depois",
           "Depois de falares, fica em silêncio durante cinco segundos. Repara no que o outro diz a seguir.",
-          "DIA 6 — O momento certo",
+          "DIA 6: O momento certo",
           "Identifica uma situação em que tens de falar e tens estado a calar. Escolhe a data e a hora.",
-          "DIA 7 — A revisão",
+          "DIA 7: A revisão",
           "Falaste mais ou menos esta semana? E mais importante: falaste melhor? O que ficou por dizer?"
         ]
       },
@@ -2383,7 +2383,7 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "paragrafo",
-        "texto": "A Edna — a mesma Edna do capítulo sobre disciplina — teve o ano mais difícil da vida. Perdeu o emprego em Março. Em Abril, adoeceu. Em Maio, a mãe foi internada."
+        "texto": "A Edna, a mesma Edna do capítulo sobre disciplina, teve o ano mais difícil da vida. Perdeu o emprego em Março. Em Abril, adoeceu. Em Maio, a mãe foi internada."
       },
       {
         "tipo": "paragrafo",
@@ -2437,21 +2437,21 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "exercicio",
-        "titulo": "Exercício de 7 dias — A Corrente Inquebrável",
+        "titulo": "Exercício de 7 dias: A Corrente Inquebrável",
         "linhas": [
-          "DIA 1 — A próxima acção",
+          "DIA 1: A próxima acção",
           "Escreve, agora, a tua próxima acção concreta. Horário. Tarefa. Minutos.",
-          "DIA 2 — A meta ridícula",
+          "DIA 2: A meta ridícula",
           "Define uma meta tão pequena que pareça estúpida. Hoje, não esta semana.",
-          "DIA 3 — A rotina",
+          "DIA 3: A rotina",
           "Repete a mesma hora e a mesma tarefa durante sete dias. O ritual vale mais que a vontade.",
-          "DIA 4 — A comparação",
+          "DIA 4: A comparação",
           "Escreve o que estás a comparar e pergunta: é justo? Apaga essa comparação da tua cabeça.",
-          "DIA 5 — A segunda tentativa",
+          "DIA 5: A segunda tentativa",
           "Escolhe algo que já falhaste. Faz hoje um passo novo sobre isso.",
-          "DIA 6 — O responsável",
+          "DIA 6: O responsável",
           "Diz a uma pessoa que te pergunte pela tua cadeia. Pede-lhe que te pergunte de quinze em quinze dias.",
-          "DIA 7 — A revisão",
+          "DIA 7: A revisão",
           "Quebraste a cadeia em algum dia? O que fizeste para não quebrar dois seguidos? Qual é a regra para amanhã?"
         ]
       },
@@ -2469,7 +2469,7 @@ export const textos: Texto[] = [
   {
     "id": "conclusao",
     "tipo": "conclusao",
-    "titulo": "Conclusão — A Tua Hora É Agora",
+    "titulo": "Conclusão: A Tua Hora É Agora",
     "imagem": "conclusao",
     "blocos": [
       {
@@ -2486,7 +2486,7 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "paragrafo",
-        "texto": "Levas uma regra: cala a boca e trabalha. Levas três ferramentas: foco, consistência e a coragem de agir com medo. Levas uma lista de armadilhas — a aprovação, o ruído, a discussão, a comparação — e a forma de as evitar."
+        "texto": "Levas uma regra: cala a boca e trabalha. Levas três ferramentas: foco, consistência e a coragem de agir com medo. Levas uma lista de armadilhas, a aprovação, o ruído, a discussão, a comparação, e a forma de as evitar."
       },
       {
         "tipo": "paragrafo",
@@ -2556,31 +2556,31 @@ export const textos: Texto[] = [
       },
       {
         "tipo": "paragrafo",
-        "texto": "**Dia 1 — Silencia.** Não contas nenhum plano a ninguém. Silencias três páginas ou três conversas que te distraem."
+        "texto": "**Dia 1: Silencia.** Não contas nenhum plano a ninguém. Silencias três páginas ou três conversas que te distraem."
       },
       {
         "tipo": "paragrafo",
-        "texto": "**Dia 2 — Escolhe.** Escolhes UMA coisa para focar nos próximos noventa dias. Não a contas a ninguém."
+        "texto": "**Dia 2: Escolhe.** Escolhes UMA coisa para focar nos próximos noventa dias. Não a contas a ninguém."
       },
       {
         "tipo": "paragrafo",
-        "texto": "**Dia 3 — Começa pequeno.** Fazes a primeira acção pequena: trinta minutos, em silêncio, sem publicar."
+        "texto": "**Dia 3: Começa pequeno.** Fazes a primeira acção pequena: trinta minutos, em silêncio, sem publicar."
       },
       {
         "tipo": "paragrafo",
-        "texto": "**Dia 4 — Age com medo.** Fazes uma coisa que tens medo de fazer, mas que precisas. Fazes mesmo a tremer."
+        "texto": "**Dia 4: Age com medo.** Fazes uma coisa que tens medo de fazer, mas que precisas. Fazes mesmo a tremer."
       },
       {
         "tipo": "paragrafo",
-        "texto": "**Dia 5 — Não respondas.** Quando alguém te provocar ou criticar, não respondes. Guardas a tua energia."
+        "texto": "**Dia 5: Não respondas.** Quando alguém te provocar ou criticar, não respondes. Guardas a tua energia."
       },
       {
         "tipo": "paragrafo",
-        "texto": "**Dia 6 — Rotina.** Trinta minutos sem telemóvel de manhã. Fazes a tua UMA coisa. À noite, escreves três coisas que fizeste bem."
+        "texto": "**Dia 6: Rotina.** Trinta minutos sem telemóvel de manhã. Fazes a tua UMA coisa. À noite, escreves três coisas que fizeste bem."
       },
       {
         "tipo": "paragrafo",
-        "texto": "**Dia 7 — Olha para trás.** Vês o que fizeste em silêncio. Ninguém viu, mas tu fizeste. Agora decides: vais continuar?"
+        "texto": "**Dia 7: Olha para trás.** Vês o que fizeste em silêncio. Ninguém viu, mas tu fizeste. Agora decides: vais continuar?"
       },
       {
         "tipo": "titulo",

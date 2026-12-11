@@ -14,6 +14,8 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { useAuth } from '../auth/AuthProvider';
 import { BotaoDourado } from '../componentes/BotaoDourado';
+import { EcraCarregamento } from '../componentes/EcraCarregamento';
+import { EntradaSuave } from '../componentes/EntradaSuave';
 import { useTema } from '../estado/useTema';
 import { useFontes } from '../theme/Fontes';
 import { sans, sansMedio } from '../theme/tipografia';
@@ -61,6 +63,7 @@ export function Entrar({ navigation }: Props) {
       style={[estilos.ecra, { backgroundColor: tema.fundo }]}
       behavior={Platform.OS === 'ios' ? 'padding' : undefined}
     >
+      <EntradaSuave>
       <ScrollView
         contentContainerStyle={[
           estilos.conteudo,
@@ -126,6 +129,10 @@ export function Entrar({ navigation }: Props) {
           </Pressable>
         </View>
       </ScrollView>
+      </EntradaSuave>
+      {carregando ? (
+        <EcraCarregamento variante="sobreposicao" mensagem="A entrar na tua conta…" />
+      ) : null}
     </KeyboardAvoidingView>
   );
 }

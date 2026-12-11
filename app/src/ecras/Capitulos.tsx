@@ -6,6 +6,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { AnelProgresso } from '../componentes/AnelProgresso';
 import { Cabecalho } from '../componentes/Cabecalho';
 import { CartaoCapitulo } from '../componentes/CartaoCapitulo';
+import { EntradaSuave } from '../componentes/EntradaSuave';
 import { capitulos } from '../data/capitulos';
 import { useAppEstado } from '../estado/AppEstado';
 import { useTema } from '../estado/useTema';
@@ -24,6 +25,7 @@ export function Capitulos({ navigation }: Props) {
   const abrirLeitor = useAbrirLeitor();
 
   return (
+    <EntradaSuave deslocamento={false}>
     <View style={[estilos.ecra, { backgroundColor: tema.fundo }]}>
       <Cabecalho titulo="Capítulos" aoVoltar={() => navigation.goBack()} />
       <FlatList
@@ -73,6 +75,7 @@ export function Capitulos({ navigation }: Props) {
         }
       />
     </View>
+    </EntradaSuave>
   );
 }
 

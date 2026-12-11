@@ -15,6 +15,7 @@ import {
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { CaixaCitacao } from '../componentes/CaixaCitacao';
+import { EntradaSuave } from '../componentes/EntradaSuave';
 import { TextoRico } from '../componentes/TextoRico';
 import { obterTexto, textos } from '../data/capitulos';
 import { imagemDe } from '../data/imagens';
@@ -67,9 +68,14 @@ export function Leitor({ route, navigation }: Props) {
   const [percentagem, setPercentagem] = useState(progresso[texto.id] ?? 0);
   const marcado = estaMarcado(texto.id);
 
+  const [idAnterior, setIdAnterior] = useState(texto.id);
+  if (idAnterior !== texto.id) {
+    setIdAnterior(texto.id);
+    setPercentagem(progresso[texto.id] ?? 0);
+  }
+
   useEffect(() => {
     definirUltimoId(texto.id);
-    setPercentagem(progresso[texto.id] ?? 0);
     posicionado.current = false;
     ultimoGuardado.current = 0;
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -86,7 +92,7 @@ export function Leitor({ route, navigation }: Props) {
         definirProgresso(texto.id, pct);
       }
     },
-    [definirProgresso, texto.id],
+    [definirProgresso, texto.id, setPercentagem],
   );
 
   const guardar = useCallback(
@@ -109,11 +115,7 @@ export function Leitor({ route, navigation }: Props) {
       });
       setPercentagem(guardado);
     }
-  }, [progresso, texto.id]);
-
-  useEffect(() => {
-    posicionar();
-  }, [posicionar, alturaConteudo.current, alturaVista.current]);
+  }, [progresso, texto.id, setPercentagem]);
 
   const irPara = (destino: { id: string }) => {
     guardar(percentagem);
@@ -134,11 +136,12 @@ export function Leitor({ route, navigation }: Props) {
   const paginacao =
     texto.tipo === 'capitulo'
       ? `${texto.numero} / 19`
-      : (ROTULOS_EXTRA[texto.id] ?? '—');
+      : (ROTULOS_EXTRA[texto.id] ?? '');
 
   const alturaBarra = 118 + insets.bottom;
 
   return (
+    <EntradaSuave deslocamento={false}>
     <View style={[estilos.ecra, { backgroundColor: tema.fundo }]}>
       <View
         style={[
@@ -219,7 +222,7 @@ export function Leitor({ route, navigation }: Props) {
         />
 
         {texto.epigrafe ? (
-          <CaixaCitacao texto={texto.epigrafe} autor={texto.epigrafeAutor} />
+          <CaixaCitacao texto={texto.epigrafe} />
         ) : null}
 
         {texto.blocos.map((bloco, i) => (
@@ -316,6 +319,7 @@ export function Leitor({ route, navigation }: Props) {
         <Text style={[estilos.paginacao, { color: tema.textoFraco }]}>{paginacao}</Text>
       </View>
     </View>
+    </EntradaSuave>
   );
 }
 

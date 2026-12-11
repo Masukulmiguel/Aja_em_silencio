@@ -37,7 +37,7 @@ export function CaixaCitacao({ texto, autor, variante = 'dourada' }: Props) {
       >
         {texto}
       </Text>
-      {autor ? <Text style={[estilos.autor, { color: tema.textoFraco }]}>— {autor}</Text> : null}
+      {autor ? <Text style={[estilos.autor, { color: tema.textoFraco }]}>{autor}</Text> : null}
     </View>
   );
 }

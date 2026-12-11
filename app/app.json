@@ -24,7 +24,16 @@
     },
     "plugins": [
       "expo-font",
-      "expo-sqlite"
+      "expo-sqlite",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/inicializacao.png",
+          "imageWidth": 230,
+          "resizeMode": "contain",
+          "backgroundColor": "#0D0F12"
+        }
+      ]
     ]
   }
 }

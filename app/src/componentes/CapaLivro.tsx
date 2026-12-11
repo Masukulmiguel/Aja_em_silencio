@@ -43,11 +43,7 @@ export function CapaLivro({ largura, altura }: Props) {
           O guia para alcançar os teus objetivos{'\n'}10 vezes mais rápido que a maioria
         </Text>
       </View>
-      <View style={estilos.inferior}>
-        <Text style={[estilos.autor, { fontFamily: fontes.tituloRegular, fontSize: 12 * escala }]}>
-          Adão Xavier H. António
-        </Text>
-      </View>
+      <View style={estilos.inferior} />
     </View>
   );
 }
@@ -86,5 +82,4 @@ const estilos = StyleSheet.create({
     opacity: 0.92,
   },
   inferior: { alignItems: 'center', paddingBottom: 20 },
-  autor: { color: '#F7F4EE', letterSpacing: 0.6, opacity: 0.95 },
 });

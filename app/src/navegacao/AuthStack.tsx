@@ -37,6 +37,7 @@ export function AuthStack() {
           headerShown: false,
           contentStyle: { backgroundColor: tema.fundo },
           animation: 'slide_from_right',
+          animationDuration: 260,
         }}
       >
         <Stack.Screen name="Entrar" component={Entrar} />
