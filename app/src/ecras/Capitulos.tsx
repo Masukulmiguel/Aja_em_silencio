@@ -6,6 +6,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { AnelProgresso } from '../componentes/AnelProgresso';
 import { Cabecalho } from '../componentes/Cabecalho';
 import { CartaoCapitulo } from '../componentes/CartaoCapitulo';
+import { CartaoVidro } from '../componentes/CartaoVidro';
 import { EntradaSuave } from '../componentes/EntradaSuave';
 import { capitulos } from '../data/capitulos';
 import { useAppEstado } from '../estado/AppEstado';
@@ -36,15 +37,15 @@ export function Capitulos({ navigation }: Props) {
           paddingBottom: insets.bottom + 32,
         }}
         showsVerticalScrollIndicator={false}
-        renderItem={({ item }) => (
-          <CartaoCapitulo texto={item} aoAbrir={abrirLeitor} />
+        renderItem={({ item, index }) => (
+          <CartaoCapitulo texto={item} aoAbrir={abrirLeitor} atraso={index * 55} />
         )}
         ListFooterComponent={
-          <View
-            style={[
-              estilos.progresso,
-              { backgroundColor: tema.fundoElevado, borderColor: tema.borda },
-            ]}
+          <CartaoVidro
+            raio={16}
+            atraso={Math.min(capitulos.length, 12) * 55}
+            estilo={estilos.progressoMargem}
+            estiloConteudo={estilos.progresso}
           >
             <AnelProgresso percentagem={percentagemGlobal} tamanho={92} />
             <View style={estilos.progressoColuna}>
@@ -71,7 +72,7 @@ export function Capitulos({ navigation }: Props) {
                 />
               </View>
             </View>
-          </View>
+          </CartaoVidro>
         }
       />
     </View>
@@ -81,14 +82,12 @@ export function Capitulos({ navigation }: Props) {
 
 const estilos = StyleSheet.create({
   ecra: { flex: 1 },
+  progressoMargem: { marginTop: 12 },
   progresso: {
     flexDirection: 'row',
     alignItems: 'center',
     gap: 16,
-    borderRadius: 16,
-    borderWidth: StyleSheet.hairlineWidth,
     padding: 18,
-    marginTop: 12,
   },
   progressoColuna: { flex: 1 },
   progressoTitulo: { fontSize: 17 },

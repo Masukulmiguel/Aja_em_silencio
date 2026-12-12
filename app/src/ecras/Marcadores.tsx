@@ -61,12 +61,13 @@ export function Marcadores() {
             paddingBottom: insets.bottom + 32,
           }}
           showsVerticalScrollIndicator={false}
-          renderItem={({ item }) => (
+          renderItem={({ item, index }) => (
             <CartaoCapitulo
               texto={item}
               aoAbrir={abrirLeitor}
               marcado
               aoAlternarMarcador={alternarMarcador}
+              atraso={index * 55}
             />
           )}
         />

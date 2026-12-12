@@ -4,7 +4,6 @@ import React from 'react';
 import {
   Alert,
   Linking,
-  Pressable,
   ScrollView,
   Share,
   StyleSheet,
@@ -15,6 +14,7 @@ import {
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { useAuth } from '../auth/AuthProvider';
+import { CartaoVidro } from '../componentes/CartaoVidro';
 import { EntradaSuave } from '../componentes/EntradaSuave';
 import { useAppEstado } from '../estado/AppEstado';
 import { useTema } from '../estado/useTema';
@@ -34,17 +34,10 @@ type LinhaProps = {
 
 function Linha({ icone, rotulo, onPress, direita, textoAAa, tema, fontes }: LinhaProps) {
   return (
-    <Pressable
+    <CartaoVidro
       onPress={onPress}
-      disabled={!onPress}
-      style={({ pressed }) => [
-        estilos.linha,
-        {
-          backgroundColor: tema.fundoElevado,
-          borderColor: tema.borda,
-          opacity: pressed && onPress ? 0.7 : 1,
-        },
-      ]}
+      raio={14}
+      estiloConteudo={estilos.linha}
     >
       <View style={[estilos.iconeCaixa, { backgroundColor: tema.fundoSuave }]}>
         {textoAAa ? (
@@ -64,7 +57,7 @@ function Linha({ icone, rotulo, onPress, direita, textoAAa, tema, fontes }: Linh
           <Ionicons name="chevron-forward" size={17} color={tema.textoFraco} />
         ) : null}
       </View>
-    </Pressable>
+    </CartaoVidro>
   );
 }
 
@@ -152,12 +145,7 @@ export function Definicoes() {
         </Text>
       </View>
 
-      <View
-        style={[
-          estilos.perfil,
-          { backgroundColor: tema.fundoElevado, borderColor: tema.borda },
-        ]}
-      >
+      <CartaoVidro raio={16} atraso={60} estiloConteudo={estilos.perfil}>
         <View style={[estilos.avatar, { backgroundColor: tema.fundoSuave }]}>
           <Ionicons name="person" size={30} color={tema.textoFraco} />
         </View>
@@ -169,7 +157,7 @@ export function Definicoes() {
             Leitor desde {dataLeitor}
           </Text>
         </View>
-      </View>
+      </CartaoVidro>
 
       <View style={estilos.grupo}>
         <Linha
@@ -291,10 +279,7 @@ const estilos = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     gap: 14,
-    borderRadius: 16,
-    borderWidth: StyleSheet.hairlineWidth,
     padding: 16,
-    marginBottom: 20,
   },
   avatar: {
     width: 56,
@@ -306,13 +291,11 @@ const estilos = StyleSheet.create({
   perfilTexto: { flex: 1 },
   nome: { fontSize: 18 },
   desde: { fontSize: 12.5, marginTop: 4, fontFamily: sans },
-  grupo: { gap: 10 },
+  grupo: { gap: 10, marginTop: 20 },
   linha: {
     flexDirection: 'row',
     alignItems: 'center',
     gap: 12,
-    borderRadius: 14,
-    borderWidth: StyleSheet.hairlineWidth,
     paddingHorizontal: 14,
     paddingVertical: 13,
   },

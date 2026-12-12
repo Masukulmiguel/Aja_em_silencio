@@ -82,8 +82,8 @@ export function Inicio() {
             Ver todos
           </Text>
         </View>
-        {principais.map((cap) => (
-          <LinhaSimples key={cap.id} texto={cap} aoAbrir={abrirLeitor} />
+        {principais.map((cap, index) => (
+          <LinhaSimples key={cap.id} texto={cap} aoAbrir={abrirLeitor} atraso={index * 55} />
         ))}
         <View style={[estilos.progresso, { borderColor: tema.borda }]}>
           <Ionicons name="stats-chart-outline" size={16} color={tema.dourado} />

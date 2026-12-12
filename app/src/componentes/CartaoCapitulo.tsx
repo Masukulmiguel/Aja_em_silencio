@@ -7,31 +7,35 @@ import type { Texto } from '../data/tipos';
 import { useTema } from '../estado/useTema';
 import { useFontes } from '../theme/Fontes';
 import { sans } from '../theme/tipografia';
+import { CartaoVidro } from './CartaoVidro';
 
 type Props = {
   texto: Texto;
   aoAbrir: (id: string) => void;
   marcado?: boolean;
   aoAlternarMarcador?: (id: string) => void;
+  atraso?: number;
 };
 
-export function CartaoCapitulo({ texto, aoAbrir, marcado, aoAlternarMarcador }: Props) {
+export function CartaoCapitulo({
+  texto,
+  aoAbrir,
+  marcado,
+  aoAlternarMarcador,
+  atraso = 0,
+}: Props) {
   const tema = useTema();
   const fontes = useFontes();
   const rotulo =
     texto.tipo === 'capitulo' ? `${texto.numero}. ${texto.titulo}` : texto.titulo;
 
   return (
-    <Pressable
+    <CartaoVidro
       onPress={() => aoAbrir(texto.id)}
-      style={({ pressed }) => [
-        estilos.base,
-        {
-          backgroundColor: tema.fundoElevado,
-          borderColor: tema.borda,
-          opacity: pressed ? 0.75 : 1,
-        },
-      ]}
+      atraso={atraso}
+      raio={16}
+      estilo={estilos.espaco}
+      estiloConteudo={estilos.base}
     >
       <Image source={imagemDe(texto.imagem)} style={estilos.miniatura} />
       <View style={estilos.conteudo}>
@@ -58,18 +62,16 @@ export function CartaoCapitulo({ texto, aoAbrir, marcado, aoAlternarMarcador }: 
       ) : (
         <Ionicons name="chevron-forward" size={20} color={tema.textoFraco} />
       )}
-    </Pressable>
+    </CartaoVidro>
   );
 }
 
 const estilos = StyleSheet.create({
+  espaco: { marginBottom: 12 },
   base: {
     flexDirection: 'row',
     alignItems: 'center',
-    borderRadius: 14,
-    borderWidth: StyleSheet.hairlineWidth,
     padding: 10,
-    marginBottom: 10,
     gap: 12,
   },
   miniatura: { width: 62, height: 62, borderRadius: 10, backgroundColor: '#0D0F12' },

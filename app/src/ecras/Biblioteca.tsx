@@ -119,8 +119,8 @@ export function Biblioteca() {
           <Text style={[estilos.tituloSeccao, { fontFamily: fontes.titulo, color: tema.texto }]}>
             Capítulos
           </Text>
-          {capitulosVisiveis.map((cap) => (
-            <LinhaSimples key={cap.id} texto={cap} aoAbrir={abrirLeitor} />
+          {capitulosVisiveis.map((cap, index) => (
+            <LinhaSimples key={cap.id} texto={cap} aoAbrir={abrirLeitor} atraso={index * 45} />
           ))}
         </>
       ) : null}
@@ -130,8 +130,8 @@ export function Biblioteca() {
           <Text style={[estilos.tituloSeccao, { fontFamily: fontes.titulo, color: tema.texto }]}>
             Outros Textos
           </Text>
-          {extrasVisiveis.map((t) => (
-            <LinhaSimples key={t.id} texto={t} aoAbrir={abrirLeitor} />
+          {extrasVisiveis.map((t, index) => (
+            <LinhaSimples key={t.id} texto={t} aoAbrir={abrirLeitor} atraso={index * 45} />
           ))}
         </>
       ) : null}
